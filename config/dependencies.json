@@ -1,0 +1,69 @@
+{
+  "dependencies": [
+    {
+      "name": "torch",
+      "version": "2.5.1",
+      "description": "PyTorch深度学习框架",
+      "size_mb": 800.0,
+      "download_url": "https://download.pytorch.org/whl/cu118/torch-2.5.1%2Bcu118-cp310-cp310-win_amd64.whl",
+      "checksum": "",
+      "required": true,
+      "status": "pending",
+      "progress": 0.0,
+      "error_message": "",
+      "install_command": "{python} -m pip install {file_path} --force-reinstall"
+    },
+    {
+      "name": "torchvision",
+      "version": "0.20.1",
+      "description": "PyTorch视觉库",
+      "size_mb": 15.0,
+      "download_url": "https://download.pytorch.org/whl/cu118/torchvision-0.20.1%2Bcu118-cp310-cp310-win_amd64.whl",
+      "checksum": "",
+      "required": true,
+      "status": "pending",
+      "progress": 0.0,
+      "error_message": "",
+      "install_command": ""
+    },
+    {
+      "name": "ultralytics",
+      "version": "8.3.40",
+      "description": "YOLO目标检测框架",
+      "size_mb": 0.5,
+      "download_url": "https://files.pythonhosted.org/packages/.../ultralytics-8.3.40-py3-none-any.whl",
+      "checksum": "",
+      "required": true,
+      "status": "pending",
+      "progress": 0.0,
+      "error_message": "",
+      "install_command": ""
+    },
+    {
+      "name": "cv2",
+      "version": "4.10.0",
+      "description": "OpenCV计算机视觉库",
+      "size_mb": 40.0,
+      "download_url": "https://files.pythonhosted.org/packages/.../opencv_python-4.10.0-cp310-cp310-win_amd64.whl",
+      "checksum": "",
+      "required": true,
+      "status": "pending",
+      "progress": 0.0,
+      "error_message": "",
+      "install_command": ""
+    },
+    {
+      "name": "PySide6",
+      "version": "6.8.1",
+      "description": "Qt6 Python绑定",
+      "size_mb": 120.0,
+      "download_url": "https://files.pythonhosted.org/packages/.../PySide6-6.8.1-cp310-cp310-win_amd64.whl",
+      "checksum": "",
+      "required": true,
+      "status": "pending",
+      "progress": 0.0,
+      "error_message": "",
+      "install_command": ""
+    }
+  ]
+}

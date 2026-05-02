@@ -1,0 +1,37 @@
+# YOLO 26 Platform - GPU Requirements
+# GPU训练专用依赖配置
+# Python 3.8 - 3.12 (推荐 3.10)
+#
+# ============================================
+# 安装前请确认您的CUDA版本:
+#   nvidia-smi  # 查看CUDA驱动版本
+# ============================================
+
+# ==================== CUDA 11.8 (推荐) ====================
+# 适用于NVIDIA驱动 >= 450.xx
+# 安装命令:
+pip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu118
+
+# ==================== CUDA 12.1 ====================
+# 适用于NVIDIA驱动 >= 525.xx
+# 安装命令:
+# pip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+
+# ==================== CUDA 12.4 ====================
+# 适用于NVIDIA驱动 >= 550.xx
+# 安装命令:
+# pip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu124
+
+# ==================== 其他GPU依赖 ====================
+# 安装完PyTorch后，执行:
+# pip install -r requirements.txt
+
+# GPU监控工具
+nvidia-ml-py>=12.535.0
+pynvml>=11.5.0
+
+# PDF导出
+reportlab>=4.0.0
+
+# 混合精度训练
+# apex  # 可选，用于高级混合精度训练

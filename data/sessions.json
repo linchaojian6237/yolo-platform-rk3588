@@ -1,0 +1,49 @@
+{
+  "sessions": [
+    {
+      "id": "ee5908cd-dc4d-4fde-b7b9-6424933101b9",
+      "user_id": "a39a3518-2dfc-49e7-af15-688f5d7f9aa7",
+      "token": "407234ab-9bee-4689-8ab7-5815767678a7",
+      "created_at": "2026-03-31T16:32:22.767804",
+      "expires_at": "2026-03-31T17:02:22.767805",
+      "last_activity_at": "2026-03-31T16:32:22.767811",
+      "ip_address": "",
+      "user_agent": "",
+      "is_valid": true
+    },
+    {
+      "id": "6338e9e2-125a-405c-a028-24a3593a53ba",
+      "user_id": "a39a3518-2dfc-49e7-af15-688f5d7f9aa7",
+      "token": "f3911e1a-0a17-43ac-99f7-3f1f015055a5",
+      "created_at": "2026-03-31T16:39:01.653122",
+      "expires_at": "2026-03-31T17:09:01.653123",
+      "last_activity_at": "2026-03-31T16:39:01.653131",
+      "ip_address": "",
+      "user_agent": "",
+      "is_valid": true
+    },
+    {
+      "id": "9ddb8056-5540-44fb-8b12-daf9405e3422",
+      "user_id": "a39a3518-2dfc-49e7-af15-688f5d7f9aa7",
+      "token": "1c7107c9-c104-4fc0-97fd-295af251199c",
+      "created_at": "2026-03-31T16:47:29.722205",
+      "expires_at": "2026-03-31T17:17:29.722206",
+      "last_activity_at": "2026-03-31T16:47:29.722215",
+      "ip_address": "",
+      "user_agent": "",
+      "is_valid": true
+    },
+    {
+      "id": "ca69dd42-1d0d-4455-8e21-ec54868f99eb",
+      "user_id": "a39a3518-2dfc-49e7-af15-688f5d7f9aa7",
+      "token": "99cd21e3-f6d0-433a-b1ab-a22b149e4974",
+      "created_at": "2026-03-31T16:52:09.473857",
+      "expires_at": "2026-03-31T17:22:09.473858",
+      "last_activity_at": "2026-03-31T16:52:09.473864",
+      "ip_address": "",
+      "user_agent": "",
+      "is_valid": true
+    }
+  ],
+  "saved_at": "2026-03-31T16:52:09.473881"
+}

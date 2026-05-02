@@ -1,0 +1,50 @@
+# YOLO 26 Platform - Minimal Requirements
+# 核心依赖，用于快速启动
+# Python 3.8 - 3.12 (推荐 3.10)
+#
+# 安装说明:
+#   1. 基础安装: pip install -r requirements-minimal.txt
+#   2. GPU版本PyTorch: 根据CUDA版本选择下方对应命令
+#   3. 完整依赖: pip install -r requirements.txt
+#
+# PyTorch GPU安装命令 (CUDA 11.8):
+#   pip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cu118
+#
+# PyTorch CPU安装命令:
+#   pip install torch==2.5.1 torchvision==0.20.1 torchaudio==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+
+# ==================== GUI Framework ====================
+PySide6>=6.6.0
+
+# ==================== Deep Learning ====================
+# 注意: 请根据Python版本和CUDA版本手动安装PyTorch
+torch>=2.0.0
+torchvision>=0.15.0
+ultralytics>=8.0.0
+
+# ==================== Computer Vision ====================
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# ==================== Data Processing ====================
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+scipy>=1.11.0
+
+# ==================== Data Formats ====================
+lxml>=4.9.0
+xmltodict>=0.13.0
+pycocotools>=2.0.6
+
+# ==================== Visualization ====================
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# ==================== PDF Export ====================
+reportlab>=4.0.0
+
+# ==================== Utilities ====================
+pyyaml>=6.0.1
+tqdm>=4.65.0
+psutil>=5.9.0

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "f7b67a31",
+    "timestamp": "2026-03-06T12:32:27.133842",
+    "action": "新建数据集",
+    "details": "通过仪表盘快速操作",
+    "user": "system"
+  },
+  {
+    "id": "ff8ff5a2",
+    "timestamp": "2026-03-10T11:12:40.006367",
+    "action": "新建数据集",
+    "details": "通过仪表盘快速操作",
+    "user": "system"
+  },
+  {
+    "id": "909d21fd",
+    "timestamp": "2026-03-11T20:59:24.450507",
+    "action": "新建数据集",
+    "details": "通过仪表盘快速操作",
+    "user": "system"
+  },
+  {
+    "id": "425fed80",
+    "timestamp": "2026-03-21T08:54:23.585923",
+    "action": "开始训练",
+    "details": "通过仪表盘快速操作",
+    "user": "system"
+  },
+  {
+    "id": "9551da9b",
+    "timestamp": "2026-03-21T08:54:27.673117",
+    "action": "导入数据集",
+    "details": "通过仪表盘快速操作",
+    "user": "system"
+  },
+  {
+    "id": "824c88ba",
+    "timestamp": "2026-03-21T08:54:35.745583",
+    "action": "开始训练",
+    "details": "通过仪表盘快速操作",
+    "user": "system"
+  },
+  {
+    "id": "9e5ad8bc",
+    "timestamp": "2026-03-21T08:54:38.352038",
+    "action": "开始训练",
+    "details": "通过仪表盘快速操作",
+    "user": "system"
+  },
+  {
+    "id": "81a43b06",
+    "timestamp": "2026-03-21T10:57:17.214954",
+    "action": "开始训练",
+    "details": "通过仪表盘快速操作",
+    "user": "system"
+  },
+  {
+    "id": "653e94c1",
+    "timestamp": "2026-03-21T10:57:19.541474",
+    "action": "模型评估",
+    "details": "通过仪表盘快速操作",
+    "user": "system"
+  },
+  {
+    "id": "2518bb7f",
+    "timestamp": "2026-03-21T10:57:21.173404",
+    "action": "导出模型",
+    "details": "通过仪表盘快速操作",
+    "user": "system"
+  },
+  {
+    "id": "8ae1c52a",
+    "timestamp": "2026-03-21T10:57:22.364003",
+    "action": "运行推理",
+    "details": "通过仪表盘快速操作",
+    "user": "system"
+  },
+  {
+    "id": "d046f365",
+    "timestamp": "2026-03-21T10:57:23.860559",
+    "action": "开始训练",
+    "details": "通过仪表盘快速操作",
+    "user": "system"
+  },
+  {
+    "id": "e534cdbe",
+    "timestamp": "2026-03-21T10:57:24.971639",
+    "action": "导入数据集",
+    "details": "通过仪表盘快速操作",
+    "user": "system"
+  },
+  {
+    "id": "5434dbc7",
+    "timestamp": "2026-03-21T10:57:26.457554",
+    "action": "新建数据集",
+    "details": "通过仪表盘快速操作",
+    "user": "system"
+  },
+  {
+    "id": "dca5cb98",
+    "timestamp": "2026-03-21T11:28:51.163131",
+    "action": "导入数据集",
+    "details": "通过仪表盘快速操作",
+    "user": "system"
+  },
+  {
+    "id": "ddf7ac72",
+    "timestamp": "2026-03-26T13:50:17.326870",
+    "action": "开始训练",
+    "details": "通过仪表盘快速操作",
+    "user": "system"
+  }
+]
